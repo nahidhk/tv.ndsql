@@ -1,0 +1,162 @@
+[
+    {
+        "name": "Channel 1",
+        "username": "channel_1",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2_%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/960px-%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2_%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png"
+    },
+    {
+        "name": "G TV",
+        "username": "gtv",
+        "live": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/f/f1/Logo_of_GTV_%28Bangladesh%29.svg"
+    },
+  
+    {
+        "name": "madanichannelbangla",
+        "username": "madanichannelbangla",
+        "live": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/master.m3u8",
+        "icon": "https://madanichannelbangla.tv/assets/img/logo/b-logo.png"
+    },
+    {
+        "name": "My TV",
+        "username": "my_tv",
+        "live": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8b/Logo_of_My_TV_%28Bangladesh%29.svg/330px-Logo_of_My_TV_%28Bangladesh%29.svg.png"
+    },
+    {
+        "name": "Start News",
+        "username": "star_news",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d5/Star_News_Bangladesh_Logo.svg/330px-Star_News_Bangladesh_Logo.svg.png"
+    },
+    {
+        "name": "News 24",
+        "username": "news_24",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1708/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/2/26/News24_Logo_Bangladesh.png/250px-News24_Logo_Bangladesh.png"
+    }
+    ,
+    {
+        "name": "Atn News",
+        "username": "atn_news",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1706/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/1/18/ATN_News_Logo_without_slogan.svg/250px-ATN_News_Logo_without_slogan.svg.png"
+    }
+    ,
+    {
+        "name": "Ekattor TV",
+        "username": "ekattor_tV",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/5/57/Ekattor_TV_logo.svg/250px-Ekattor_TV_logo.svg.png"
+    }
+    ,
+    {
+        "name": "Independent Television",
+        "username": "independent",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1704/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c1/Independent_Television_Logo.svg/250px-Independent_Television_Logo.svg.png"
+    },
+    {
+        "name": "Deepto",
+        "username": "deepto",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1711/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/0/00/Logo_of_Deepto_TV.svg/250px-Logo_of_Deepto_TV.svg.png"
+    },
+    {
+        "name": "N TV",
+        "username": "n_tv",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1716/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/e/ef/NTV_%28Bangladesh%29_logo.svg/250px-NTV_%28Bangladesh%29_logo.svg.png"
+    },
+    {
+        "name": "Al Jazeera",
+        "username": "al_jazeera",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1721/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/Al_Jazeera_Media_Network_Logo.svg/250px-Al_Jazeera_Media_Network_Logo.svg.png"
+    },
+    {
+        "name": "Maasranga",
+        "username": "maasranga_television",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1722/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/3/39/Maasranga_Television_Logo.jpg"
+    },
+    {
+        "name": "Channel I",
+        "username": "channel_i",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/8/88/Channel-i.svg/250px-Channel-i.svg.png"
+    },
+    {
+        "name": "DBC News",
+        "username": "dbc_news",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C%E2%80%93%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg/250px-%E0%A6%A1%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF_%E0%A6%A8%E0%A6%BF%E0%A6%89%E0%A6%9C%E2%80%93%E0%A6%8F%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.svg.png"
+    },
+    {
+        "name": "Channel 9",
+        "username": "channel_9",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1729/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/f/ff/Channel9_bd.svg/250px-Channel9_bd.svg.png"
+    },
+    {
+        "name": "T Sports",
+        "username": "t_sports",
+        "live": "http://114.130.57.233:8080/LIVE-Sports/tracks-v1a1a2/mono.m3u8?token=SkQuhAXZxgBan1",
+        "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/T_Sports_logo.svg/250px-T_Sports_logo.svg.png"
+    },
+    {
+        "name": "Sony Max",
+        "username": "sony_max",
+        "live": "http://114.130.57.233:8080/unitedsports-bdixbd.net/video.m3u8?token=SkQuhAXZxgBan1",
+        "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/SONY_MAX_Logo_2022.png/250px-SONY_MAX_Logo_2022.png"
+    },
+    {
+        "name": "Jamuna TV",
+        "username": "jamuna_tv",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1701/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Jamuna_TV_logo.svg/330px-Jamuna_TV_logo.svg.png"
+    }
+    ,
+    {
+        "name": "Channel 24",
+        "username": "channel_24",
+        "live": "https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Logo_of_Channel_24_%28Bangladesh%29.svg/250px-Logo_of_Channel_24_%28Bangladesh%29.svg.png"
+    },
+    {
+        "name": "B TV",
+        "username": "btn",
+        "live": "http://103.165.93.31:8095/btv/tracks-v1a1/mono.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Bangladesh_Television_logo.svg/250px-Bangladesh_Television_logo.svg.png"
+    },
+    {
+        "name": "Somoy TV",
+        "username": "somoy_tv",
+        "live": "http://103.165.93.31:8095/somoyTv/tracks-v1a1/mono.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/SOMOY_TV_Logo.svg/250px-SOMOY_TV_Logo.svg.png",
+        "server" : [
+            {
+                "server1" : "https://live.thebosstv.com:30443/dwlive/Somoy-TV/playlist.m3u8"
+            }
+        ]
+    },
+    {
+        "name": " P TV",
+        "username": "p_tv",
+        "live": "http://103.165.93.31:8095/ptv/tracks-v1a1/mono.m3u8",
+        "icon": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/PTV_Sports.png/250px-PTV_Sports.png"
+    },
+    {
+        "name": "Willow",
+        "username": "willow",
+        "live": "http://27.124.71.27/Willow_Extra/index.m3u8",
+        "icon": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png"
+    },
+    {
+        "name": "",
+        "username": "",
+        "live": "",
+        "icon": ""
+    }
+]

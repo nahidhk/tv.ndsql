@@ -1,13 +1,240 @@
-body {
+/* ===========================
+   Global
+=========================== */
+
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body {
+  background: #f3f5f9;
+  color: #1f2937;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===========================
+   Utility
+=========================== */
+
+.flex {
+  display: flex;
+}
+
+.center {
+  justify-content: center;
+}
+
+.around {
+  justify-content: space-around;
+}
+
+.medel {
+  align-items: center;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.w100 {
+  width: 100%;
+}
+
+/* ===========================
+   Navbar
+=========================== */
+
+.nav {
+  width: 100%;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #5b0069, #8f005c);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .2);
+}
+
+.web-logo {
+  width: 45px;
+}
+
+.add-icon {
+  color: #fff;
+  font-size: 28px;
+  transition: .3s;
+}
+
+.add-icon:hover {
+  transform: scale(1.1);
+}
+
+/* ===========================
+   Channel Card
+=========================== */
+
+.channel-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.channel {
+  width: 120px;
+  height: 120px;
+  border-radius: 16px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 2px 6px 2px;
+}
+
+
+.channel-img {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+.wrap {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.active {
+  background: #4f7cff;
+}
+
+.active img {
+  filter: brightness(0) invert(1);
+}
+
+/* ===========================
+   Video Player
+=========================== */
+
+.video {
+  width: 95%;
+  max-width: 1000px;
+
+  margin: 25px auto;
+
+  background: #111;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  padding: 10px;
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, .35);
+}
+
+.video video {
+  width: 100%;
+  aspect-ratio: 16/9;
+
+  display: block;
+
+  background: #000;
+
+  border-radius: 14px;
+}
+
+/* ===========================
+   Tablet
+=========================== */
+
+@media (max-width:992px) {
+
+  .channel {
+    width: 110px;
+    height: 120px;
+  }
+
+  .channel-img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .video {
+    width: 97%;
+  }
+
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media (max-width:768px) {
+
+  .nav {
+    padding: 10px 15px;
+  }
+
+  .web-logo {
+    width: 38px;
+  }
+
+  .add-icon {
+    font-size: 24px;
+  }
+
+  .channel-wrapper {
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .channel {
+    width: 90px;
+    height: 100px;
+
+  }
+
+  .channel-img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .video {
+    width: 100%;
+    margin: 15px auto;
+    border-radius: 0;
+    padding: 0;
+  }
+
+  .video video {
+    border-radius: 0;
+  }
+
+}
+
+/* ===========================
+   Small Mobile
+=========================== */
+
+@media (max-width:480px) {
+
+  .channel {
+    width: 80px;
+    height: 90px;
+  }
+
+  .channel-img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .add-icon {
+    font-size: 22px;
+  }
+
 }
