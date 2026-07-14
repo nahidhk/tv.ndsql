@@ -1,13 +1,18 @@
+import { Routes, Route } from "react-router-dom";
 import Nav from "./components/Nav";
-import { Route , Router } from "react-router-dom";
-import Channel from "./components/Channel";
+import Home from "./page/Home";
+import All from "./components/All";
+import Footer from "./components/Footer";
 
 function App() {
-  
   return (
     <>
-    <Nav />
-    <Channel />
+      <Nav />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/all" element={<All />} />
+      </Routes>
+      <Footer />
     </>
   );
 }

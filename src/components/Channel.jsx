@@ -1,14 +1,29 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useCallback } from "react";
 import Video from "./Video";
-import jsonCDAta from "../chennal.json";
-import { CiMenuKebab } from "react-icons/ci";
 
 export default function Channel() {
+    const serverLink = "https://api.ndsql.top/tv/index.json";
+
+    const [jsonCDAta, setjsonCDAta] = useState([]);
     const [selectChannel, setSelectChannel] = useState("");
     const [hashCode, setHashCode] = useState(window.location.hash);
 
-    // Hash অনুযায়ী Channel Select
-    const loadChannel = () => {
+    // JSON Load
+    useEffect(() => {
+        fetch(serverLink)
+            .then((response) => response.json())
+            .then((data) => {
+                setjsonCDAta(data);
+            })
+            .catch((error) => {
+                console.error("Fetch Error:", error);
+            });
+    }, []);
+
+    // Hash অনুযায়ী Channel Load
+    const loadChannel = useCallback(() => {
+        if (jsonCDAta.length === 0) return;
+
         const hash = window.location.hash.replace("#", "");
 
         if (hash) {
@@ -23,17 +38,21 @@ export default function Channel() {
             }
         }
 
-        // Default প্রথম Channel
-        if (jsonCDAta.length > 0) {
-            setSelectChannel(jsonCDAta[0].live);
-            window.location.hash = jsonCDAta[0].username;
-            setHashCode(window.location.hash);
-        }
-    };
+        // প্রথম Channel Default
+        const first = jsonCDAta[0];
+        setSelectChannel(first.live);
+        window.location.hash = first.username;
+        setHashCode("#" + first.username);
 
+    }, [jsonCDAta]);
+
+    // JSON Load হওয়ার পরে
     useEffect(() => {
         loadChannel();
+    }, [loadChannel]);
 
+    // Hash Change Listen
+    useEffect(() => {
         const handleHashChange = () => {
             loadChannel();
         };
@@ -43,17 +62,13 @@ export default function Channel() {
         return () => {
             window.removeEventListener("hashchange", handleHashChange);
         };
-    }, []);
+    }, [loadChannel]);
 
-    const mirrorVinChannel = (username, tv) => {
-        setSelectChannel(tv);
+    // Channel Change
+    const mirrorVinChannel = (username) => {
         window.location.hash = username;
-        setHashCode("#" + username);
-        setTimeout(() => {
-            window.location.reload();
-        }, 500);
-
     };
+
     return (
         <>
             <div id={window.location.hash.replace("#", "")}>
@@ -76,20 +91,18 @@ export default function Channel() {
                     {jsonCDAta.map((item, index) => (
                         <div
                             key={index}
-                            className={`channel flex center medel ${hashCode === "#" + item.username
-                                ? "active"
-                                : ""
-                                }`}
+                            className={`channel flex center medel ${
+                                hashCode === "#" + item.username
+                                    ? "active"
+                                    : ""
+                            }`}
                             onClick={() =>
-                                mirrorVinChannel(
-                                    item.username,
-                                    item.live
-                                )
+                                mirrorVinChannel(item.username)
                             }
                         >
                             <img
                                 className="channel-img"
-                                src={item.icon}
+                                src={item.icon || undefined}
                                 alt={item.name}
                             />
                         </div>
