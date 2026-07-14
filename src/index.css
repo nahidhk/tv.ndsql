@@ -33,6 +33,9 @@ body {
 .medel {
   align-items: center;
 }
+.beet{
+  justify-content: space-between;
+}
 
 .pointer {
   cursor: pointer;
@@ -50,10 +53,9 @@ body {
   width: 100%;
   padding: 12px 20px;
   background: linear-gradient(135deg, #5b0069, #8f005c);
-  position: sticky;
+  position: fixed;
   top: 0;
   z-index: 999;
-
   box-shadow: 0 4px 20px rgba(0, 0, 0, .2);
 }
 
@@ -108,12 +110,12 @@ body {
 }
 
 .active {
-  background: #4f7cff;
+  border: 1px solid #000;
 }
 
-.active img {
+/* .active img {
   filter: brightness(0) invert(1);
-}
+} */
 
 /* ===========================
    Video Player

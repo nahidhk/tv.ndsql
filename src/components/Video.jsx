@@ -44,20 +44,23 @@ export default function Video({ data }) {
 
             if (hls) hls.destroy();
         };
-    }, [data]); // data পরিবর্তন হলে নতুন stream load হবে
+    }, [data]);
 
     return (
-        <div className="video">
-            <video
-                ref={videoRef}
-                controls
-                autoPlay
-                muted
-                playsInline
-                disablePictureInPicture
-                controlsList="nodownload noplaybackrate"
-                onContextMenu={(e) => e.preventDefault()}
-            />
-        </div>
+        <>
+            <br /><br /><br /> 
+
+            <div className="video">
+                <video
+                    ref={videoRef}
+                    controls
+                    autoPlay
+                    playsInline
+                    disablePictureInPicture
+                    controlsList="nodownload noplaybackrate"
+                    onContextMenu={(e) => e.preventDefault()}
+                />
+            </div>
+        </>
     );
 }

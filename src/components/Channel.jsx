@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import Video from "./Video";
 import jsonCDAta from "../chennal.json";
+import { CiMenuKebab } from "react-icons/ci";
 
 export default function Channel() {
     const [selectChannel, setSelectChannel] = useState("");
@@ -48,12 +49,16 @@ export default function Channel() {
         setSelectChannel(tv);
         window.location.hash = username;
         setHashCode("#" + username);
-        window.location.reload();
-    };
+        setTimeout(() => {
+            window.location.reload();
+        }, 500);
 
+    };
     return (
         <>
-            <Video data={selectChannel} />
+            <div id={window.location.hash.replace("#", "")}>
+                <Video data={selectChannel} />
+            </div>
 
             <div className="w100">
                 <h2
@@ -72,8 +77,8 @@ export default function Channel() {
                         <div
                             key={index}
                             className={`channel flex center medel ${hashCode === "#" + item.username
-                                    ? "active1"
-                                    : ""
+                                ? "active"
+                                : ""
                                 }`}
                             onClick={() =>
                                 mirrorVinChannel(
