@@ -80,6 +80,10 @@ body {
 .footer a{
   text-decoration: none;
 }
+.img_p{
+  height: 80px;
+  margin: 10px;
+}
 
 /* ===========================
    Channel Card
